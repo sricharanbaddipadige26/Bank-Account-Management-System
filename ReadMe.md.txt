@@ -1,19 +1,19 @@
 # Bank Account Management System
 
 ## 1. Project Title
-Bank Account Management System using Java.
+Bank Account Management System Using Java
 
 ## 2. Project Description
 
 The Bank Account Management System is a console-based Java application developed as part of the 6-Week Java Development Internship.
 
-This application helps users manage bank account information through a simple menu-driven interface.
+The application allows users to manage bank account information through a menu-driven interface.
 
-Users can create accounts, view account details, search accounts, update information, delete accounts, deposit money and withdraw money.
+Users can create new accounts, view account details, search accounts, update account information, delete accounts, deposit money and withdraw money.
 
 ## 3. Features
 
-- Add New Bank Account
+- Add New Account
 - View All Accounts
 - Search Account
 - Update Account Details
@@ -21,14 +21,13 @@ Users can create accounts, view account details, search accounts, update informa
 - Deposit Money
 - Withdraw Money
 - Check Account Balance
+- Prevent Duplicate Account Numbers
 - Input Validation
-- Duplicate Account Prevention
 
 ## 4. Technologies Used
 
 - Java
-- Object-Oriented Programming
-- VS Code
+- Visual Studio Code
 - Git
 - GitHub
 
@@ -41,35 +40,35 @@ Users can create accounts, view account details, search accounts, update informa
 - Inheritance
 - Polymorphism
 - Abstraction
+- Method Overriding
 - ArrayList
 - Exception Handling
-- Method Overriding
 - Static Methods and Variables
 
 ## 6. How to Run the Project
 
 ### Requirements
-- Java JDK installed
-- Visual Studio Code or any Java-supported IDE
+- Java JDK
+- Visual Studio Code or any Java IDE
 
-### Steps
+### Execution Steps
 
-1. Clone or download this repository.
-2. Open the project folder in VS Code.
+1. Download or clone the repository.
+2. Open the project folder.
 3. Open the terminal.
-4. Compile the Java program:
+4. Compile the Java program.
 
 ```bash
 javac BankManagement.java
 ```
 
-5. Run the application:
+5. Run the application.
 
 ```bash
 java BankManagement
 ```
 
-6. Select an option from the menu.
+6. Select an option from the main menu.
 
 ## 7. Sample Output
 
@@ -98,21 +97,23 @@ Account Added Successfully!
 
 ## 8. Future Improvements
 
-- Store account information permanently using file handling.
-- Implement HashMap and HashSet for efficient account management.
+- Implement File Handling to store account information permanently.
+- Use HashMap and HashSet for account management.
 - Add transaction history.
-- Implement multithreading.
-- Add a graphical user interface.
+- Implement Multithreading.
 - Connect the application to a database.
+- Develop a graphical user interface.
 
 ## 9. Conclusion
 
-This project helped me understand and implement Java programming concepts through a practical application.
+This project helped me understand Java programming concepts through practical application development.
 
-It improved my knowledge of object-oriented programming, collections, exception handling and menu-driven application development.
+It improved my understanding of object-oriented programming, collections, exception handling and menu-driven applications.
 
 ## 10. Author
 
-**B Sri Charan**
+Name: B Sri Charan
 
-Java Development Intern
+Project: Bank Account Management System
+
+Internship: 6-Week Java Development Internship

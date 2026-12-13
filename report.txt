@@ -1,0 +1,156 @@
+# BANK ACCOUNT MANAGEMENT SYSTEM
+### Java Application Development – Final Project
+
+**Submitted by:** B Sri Charan
+
+**Technology:** Java
+
+**Internship:** 6-Week Java Development Internship
+
+---
+
+## 1. Project Title
+
+Bank Account Management System Using Java.
+
+## 2. Introduction
+
+The Bank Account Management System is a console-based Java application designed to manage basic banking operations.
+
+It allows users to create bank accounts, view account details, search for accounts, update account information, delete accounts, deposit money and withdraw money.
+
+The application uses Java programming concepts and provides a simple menu-driven interface.
+
+## 3. Objective
+
+The main objective of this project is to develop a Java-based management application by applying the concepts learned during the six-week internship.
+
+The project aims to:
+
+- Understand object-oriented programming.
+- Implement basic banking operations.
+- Learn how to manage records using collections.
+- Handle invalid user inputs.
+- Develop a menu-driven Java application.
+
+## 4. Features
+
+The major features of the application are:
+
+1. Add Account – Creates a new bank account.
+2. View Accounts – Displays all available accounts.
+3. Search Account – Finds an account using its account number.
+4. Update Account – Updates account holder information.
+5. Delete Account – Removes an account.
+6. Deposit Money – Adds money to an account.
+7. Withdraw Money – Withdraws money from an account.
+8. Exit – Closes the application.
+
+## 5. Concepts Used
+
+The following Java concepts are implemented:
+
+**Classes and Objects:** Used to represent bank accounts and manage account information.
+
+**Constructors:** Used to initialize account details.
+
+**Encapsulation:** Private variables are accessed using getter and setter methods.
+
+**Inheritance:** SavingsAccount inherits properties and methods from BankAccount.
+
+**Polymorphism:** Method overriding is used to display account types.
+
+**Abstraction:** BankAccount is declared as an abstract class.
+
+**ArrayList:** Used to store multiple bank account records.
+
+**Exception Handling:** Used to handle invalid user inputs and runtime errors.
+
+**Static:** Used for shared methods and variables.
+
+## 6. Project Structure
+
+The project is developed using a single Java source file.
+
+```text
+BankManagementSystem/
+│
+├── BankManagement.java
+│
+├── README.md
+│
+├── screenshots/
+│
+└── documentation/
+    └── ProjectReport.pdf
+```
+
+### Classes Used
+
+**1. BankAccount**
+
+The abstract parent class containing account details, constructors, getters, setters, deposit and withdrawal methods.
+
+**2. SavingsAccount**
+
+The child class that inherits BankAccount and implements the account type method.
+
+**3. BankManagement**
+
+The main class responsible for menu operations and account management.
+
+## 7. Code Screenshots
+
+Insert screenshots of the following code sections:
+
+- BankAccount abstract class.
+- SavingsAccount inheritance.
+- Constructor and getter/setter methods.
+- Add Account method.
+- Search Account method.
+- Deposit and Withdrawal methods.
+- Main menu and switch statement.
+
+## 8. Output Screenshots
+
+Insert screenshots showing:
+
+- Main Menu.
+- Adding a new account.
+- Viewing all accounts.
+- Searching an account.
+- Updating account details.
+- Deleting an account.
+- Depositing money.
+- Withdrawing money.
+
+## 9. Challenges Faced
+
+During the development of this project, I faced some challenges:
+
+**1. Understanding Abstraction**
+
+Initially, I faced difficulty understanding abstract classes and abstract methods. I solved this by creating an abstract BankAccount class and implementing its abstract method in SavingsAccount.
+
+**2. Implementing Inheritance**
+
+I learned how to extend a parent class and use the super() keyword to initialize account details.
+
+**3. Managing Multiple Records**
+
+I used ArrayList to store and manage multiple bank accounts.
+
+**4. Handling Invalid Inputs**
+
+I implemented exception handling using try-catch blocks to prevent the application from terminating due to invalid numeric inputs.
+
+## 10. Conclusion
+
+The Bank Account Management System helped me apply the Java concepts learned during my internship.
+
+Through this project, I gained practical experience in object-oriented programming, inheritance, abstraction, polymorphism, collections and exception handling.
+
+This project improved my Java programming skills and helped me understand the development of real-world console-based applications.
+
+---
+**Submitted by: B Sri Charan**
